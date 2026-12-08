@@ -1,0 +1,54 @@
+{
+  "F": {
+    "in_country": {
+      "India": 0.98411,
+      "US": 0.98688
+    },
+    "loco": {
+      "India->US": {
+        "expected_f": 0.95603,
+        "thr_0.7": 0.95642,
+        "thr_0.75": 0.95809,
+        "rule_0.5_0.73": 0.95531,
+        "uncertain_per_s1": 0.4284,
+        "uncertain_share": 0.0902,
+        "pred_per_s1": 3.427
+      },
+      "US->India": {
+        "expected_f": 0.93347,
+        "thr_0.7": 0.93324,
+        "thr_0.75": 0.93339,
+        "rule_0.5_0.73": 0.93226,
+        "uncertain_per_s1": 0.5325,
+        "uncertain_share": 0.1121,
+        "pred_per_s1": 3.363
+      }
+    }
+  },
+  "T": {
+    "in_country": {
+      "India": 0.97991,
+      "US": 0.98573
+    },
+    "loco": {
+      "India->US": {
+        "expected_f": 0.97566,
+        "thr_0.7": 0.97562,
+        "thr_0.75": 0.97526,
+        "rule_0.5_0.73": 0.97547,
+        "uncertain_per_s1": 0.2852,
+        "uncertain_share": 0.06,
+        "pred_per_s1": 3.336
+      },
+      "US->India": {
+        "expected_f": 0.94785,
+        "thr_0.7": 0.94842,
+        "thr_0.75": 0.94975,
+        "rule_0.5_0.73": 0.94707,
+        "uncertain_per_s1": 0.4562,
+        "uncertain_share": 0.0961,
+        "pred_per_s1": 3.403
+      }
+    }
+  }
+}

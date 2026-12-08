@@ -1,0 +1,61 @@
+{
+  "macro_f05": 0.98811,
+  "by_country": {
+    "India": 0.98789,
+    "US": 0.98826
+  },
+  "by_true_count": {
+    "0": 0.9868,
+    "1": 0.96071,
+    "2": 0.98654,
+    "3": 0.98958,
+    "4": 0.99117
+  },
+  "loss": 0.01189,
+  "loss_decomposition": {
+    "multi-match: missed": 0.00806,
+    "multi-match: wrong": 0.00097,
+    "single-match: missed": 0.00184,
+    "single-match: wrong": 0.00029,
+    "singleton: missed": 0.0,
+    "singleton: wrong": 0.00074
+  },
+  "loss_share_on_entities_with_a_pair_lost_before_stage3": 0.4664,
+  "stages": {
+    "stage1": {
+      "pairs": 134158371,
+      "per_s1": 60.793,
+      "pc": 0.99005,
+      "rr": 0.9999941,
+      "oracle_f05": 0.99684
+    },
+    "stage2": {
+      "pairs": 14540289,
+      "per_s1": 6.589,
+      "pc": 0.98346,
+      "rr": 0.9999994,
+      "oracle_f05": 0.99485
+    },
+    "matches": {
+      "pairs": 7414300,
+      "per_s1": 3.36,
+      "pc": 0.96888,
+      "rr": 0.9999997,
+      "oracle_f05": 0.99011
+    }
+  },
+  "false_positives": {
+    "sibling look-alike": 7286,
+    "record of another owner": 3943,
+    "other": 2334,
+    "empty address": 69
+  },
+  "false_negatives": {
+    "lost before stage 3": 126305,
+    "empty address": 72920,
+    "other": 15154,
+    "alias only (name token-set < 50)": 14417,
+    "native script": 6997,
+    "record given to another S1": 1904
+  }
+}

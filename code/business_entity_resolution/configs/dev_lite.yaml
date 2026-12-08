@@ -1,0 +1,5 @@
+base: dev.yaml
+n_workers: 3
+prune: {n_workers: 2}
+features: {n_workers: 3}
+models: {loco: false}

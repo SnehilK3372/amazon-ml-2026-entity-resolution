@@ -1,0 +1,14 @@
+# Python 3.12.4. All MIT, BSD or Apache-2.0.
+polars==1.44.2
+pyarrow==19.0.1
+numpy==2.2.6
+scipy==1.14.0
+scikit-learn==1.7.2
+lightgbm==4.7.0
+rapidfuzz==3.14.6
+indic-transliteration==2.3.82
+pyyaml==6.0.1
+tqdm==4.67.1
+psutil==6.0.0
+pytest==9.1.1
+catboost==1.2.10

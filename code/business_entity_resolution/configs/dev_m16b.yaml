@@ -1,0 +1,3 @@
+base: dev.yaml
+work_dir: work/dev_m16b
+features: {legal_classes: fine, lift: true, n_workers: 4}

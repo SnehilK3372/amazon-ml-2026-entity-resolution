@@ -1,0 +1,20 @@
+{
+  "France": {
+    "s1": 72734,
+    "matches_per_s1": 3.333,
+    "empty_share": 0.0487,
+    "uncertain_per_s1": 0.4412
+  },
+  "India": {
+    "s1": 142930,
+    "matches_per_s1": 3.297,
+    "empty_share": 0.0582,
+    "uncertain_per_s1": 0.1565
+  },
+  "US": {
+    "s1": 44507,
+    "matches_per_s1": 3.286,
+    "empty_share": 0.0589,
+    "uncertain_per_s1": 0.1332
+  }
+}

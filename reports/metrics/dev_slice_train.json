@@ -1,0 +1,11 @@
+{
+  "s1": 245829,
+  "s1_by_country": {
+    "India": 156707,
+    "US": 89122
+  },
+  "records": 1187050,
+  "records_with_state": 0.9384541510467125,
+  "true_pairs": 851309,
+  "true_pairs_state_accuracy": 0.9999129474165613
+}

@@ -1,0 +1,16 @@
+{
+  "pairs": 834503,
+  "seconds": 27.1,
+  "pairs_per_s": 30773,
+  "n_columns": 78,
+  "nulls": {
+    "cos_a": 14529,
+    "rk_a": 14529,
+    "cos_b": 293422,
+    "rk_b": 293422,
+    "cos_c": 327761,
+    "rk_c": 327761
+  },
+  "nans": {},
+  "unexpected_nulls": []
+}

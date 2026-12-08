@@ -1,0 +1,366 @@
+{
+  "France": {
+    "words": [
+      {
+        "token": "international",
+        "n_same": 1,
+        "n_diff": 1957,
+        "diff_share": 0.9994892747701737
+      },
+      {
+        "token": "groupe",
+        "n_same": 97,
+        "n_diff": 1840,
+        "diff_share": 0.9499225606608157
+      },
+      {
+        "token": "developpement",
+        "n_same": 80,
+        "n_diff": 1836,
+        "diff_share": 0.9582463465553236
+      },
+      {
+        "token": "participations",
+        "n_same": 0,
+        "n_diff": 1912,
+        "diff_share": 1.0
+      },
+      {
+        "token": "holding",
+        "n_same": 3,
+        "n_diff": 1833,
+        "diff_share": 0.9983660130718954
+      },
+      {
+        "token": "distribution",
+        "n_same": 1,
+        "n_diff": 1810,
+        "diff_share": 0.9994478188845941
+      },
+      {
+        "token": "france",
+        "n_same": 74,
+        "n_diff": 1709,
+        "diff_share": 0.9584969153112731
+      },
+      {
+        "token": "s",
+        "n_same": 468,
+        "n_diff": 47,
+        "diff_share": 0.0912621359223301
+      },
+      {
+        "token": "fils",
+        "n_same": 106,
+        "n_diff": 20,
+        "diff_share": 0.15873015873015872
+      },
+      {
+        "token": "services",
+        "n_same": 84,
+        "n_diff": 16,
+        "diff_share": 0.16
+      },
+      {
+        "token": "cie",
+        "n_same": 72,
+        "n_diff": 9,
+        "diff_share": 0.1111111111111111
+      },
+      {
+        "token": "5arl",
+        "n_same": 23,
+        "n_diff": 4,
+        "diff_share": 0.14814814814814814
+      },
+      {
+        "token": "associes",
+        "n_same": 19,
+        "n_diff": 2,
+        "diff_share": 0.09523809523809523
+      }
+    ],
+    "substitutions": [
+      {
+        "removed": "club",
+        "added": "ecole",
+        "n_same": 23,
+        "n_diff": 188,
+        "diff_share": 0.8909952606635071
+      },
+      {
+        "removed": "comite",
+        "added": "club",
+        "n_same": 19,
+        "n_diff": 172,
+        "diff_share": 0.900523560209424
+      },
+      {
+        "removed": "club",
+        "added": "comite",
+        "n_same": 22,
+        "n_diff": 160,
+        "diff_share": 0.8791208791208791
+      },
+      {
+        "removed": "ecole",
+        "added": "club",
+        "n_same": 22,
+        "n_diff": 147,
+        "diff_share": 0.8698224852071006
+      },
+      {
+        "removed": "club",
+        "added": "amicale",
+        "n_same": 22,
+        "n_diff": 146,
+        "diff_share": 0.8690476190476191
+      },
+      {
+        "removed": "amicale",
+        "added": "club",
+        "n_same": 27,
+        "n_diff": 122,
+        "diff_share": 0.8187919463087249
+      },
+      {
+        "removed": "club",
+        "added": "sportive",
+        "n_same": 21,
+        "n_diff": 95,
+        "diff_share": 0.8189655172413793
+      },
+      {
+        "removed": "amicale",
+        "added": "ecole",
+        "n_same": 10,
+        "n_diff": 102,
+        "diff_share": 0.9107142857142857
+      },
+      {
+        "removed": "amis",
+        "added": "club",
+        "n_same": 9,
+        "n_diff": 101,
+        "diff_share": 0.9181818181818182
+      },
+      {
+        "removed": "amicale",
+        "added": "comite",
+        "n_same": 14,
+        "n_diff": 93,
+        "diff_share": 0.8691588785046729
+      },
+      {
+        "removed": "sportive",
+        "added": "club",
+        "n_same": 15,
+        "n_diff": 92,
+        "diff_share": 0.8598130841121495
+      },
+      {
+        "removed": "ecole",
+        "added": "comite",
+        "n_same": 9,
+        "n_diff": 96,
+        "diff_share": 0.9142857142857143
+      },
+      {
+        "removed": "comite",
+        "added": "amicale",
+        "n_same": 7,
+        "n_diff": 97,
+        "diff_share": 0.9326923076923077
+      },
+      {
+        "removed": "club",
+        "added": "amis",
+        "n_same": 7,
+        "n_diff": 95,
+        "diff_share": 0.9313725490196079
+      },
+      {
+        "removed": "ecole",
+        "added": "amicale",
+        "n_same": 15,
+        "n_diff": 81,
+        "diff_share": 0.84375
+      },
+      {
+        "removed": "comite",
+        "added": "ecole",
+        "n_same": 7,
+        "n_diff": 88,
+        "diff_share": 0.9263157894736842
+      },
+      {
+        "removed": "club",
+        "added": "union",
+        "n_same": 12,
+        "n_diff": 79,
+        "diff_share": 0.8681318681318682
+      },
+      {
+        "removed": "club",
+        "added": "groupe",
+        "n_same": 40,
+        "n_diff": 49,
+        "diff_share": 0.550561797752809
+      },
+      {
+        "removed": "club",
+        "added": "parents",
+        "n_same": 12,
+        "n_diff": 75,
+        "diff_share": 0.8620689655172413
+      },
+      {
+        "removed": "club",
+        "added": "centre",
+        "n_same": 14,
+        "n_diff": 67,
+        "diff_share": 0.8271604938271605
+      },
+      {
+        "removed": "parents",
+        "added": "club",
+        "n_same": 1,
+        "n_diff": 80,
+        "diff_share": 0.9876543209876543
+      },
+      {
+        "removed": "centre",
+        "added": "club",
+        "n_same": 13,
+        "n_diff": 65,
+        "diff_share": 0.8333333333333334
+      },
+      {
+        "removed": "club",
+        "added": "services",
+        "n_same": 30,
+        "n_diff": 47,
+        "diff_share": 0.6103896103896104
+      },
+      {
+        "removed": "ecole",
+        "added": "amis",
+        "n_same": 19,
+        "n_diff": 56,
+        "diff_share": 0.7466666666666667
+      },
+      {
+        "removed": "pharmacie",
+        "added": "club",
+        "n_same": 13,
+        "n_diff": 62,
+        "diff_share": 0.8266666666666667
+      },
+      {
+        "removed": "sportive",
+        "added": "ecole",
+        "n_same": 6,
+        "n_diff": 69,
+        "diff_share": 0.92
+      },
+      {
+        "removed": "amicale",
+        "added": "sportive",
+        "n_same": 13,
+        "n_diff": 61,
+        "diff_share": 0.8243243243243243
+      },
+      {
+        "removed": "club",
+        "added": "societe",
+        "n_same": 11,
+        "n_diff": 62,
+        "diff_share": 0.8493150684931506
+      },
+      {
+        "removed": "anciens",
+        "added": "club",
+        "n_same": 3,
+        "n_diff": 69,
+        "diff_share": 0.9583333333333334
+      },
+      {
+        "removed": "ecole",
+        "added": "parents",
+        "n_same": 4,
+        "n_diff": 68,
+        "diff_share": 0.9444444444444444
+      },
+      {
+        "removed": "ecole",
+        "added": "sportive",
+        "n_same": 12,
+        "n_diff": 58,
+        "diff_share": 0.8285714285714286
+      },
+      {
+        "removed": "sportive",
+        "added": "amicale",
+        "n_same": 8,
+        "n_diff": 62,
+        "diff_share": 0.8857142857142857
+      },
+      {
+        "removed": "club",
+        "added": "primaire",
+        "n_same": 11,
+        "n_diff": 58,
+        "diff_share": 0.8405797101449275
+      },
+      {
+        "removed": "union",
+        "added": "club",
+        "n_same": 11,
+        "n_diff": 58,
+        "diff_share": 0.8405797101449275
+      },
+      {
+        "removed": "amis",
+        "added": "ecole",
+        "n_same": 5,
+        "n_diff": 62,
+        "diff_share": 0.9253731343283582
+      },
+      {
+        "removed": "club",
+        "added": "fetes",
+        "n_same": 6,
+        "n_diff": 60,
+        "diff_share": 0.9090909090909091
+      },
+      {
+        "removed": "comite",
+        "added": "amis",
+        "n_same": 9,
+        "n_diff": 56,
+        "diff_share": 0.8615384615384616
+      },
+      {
+        "removed": "parents",
+        "added": "amicale",
+        "n_same": 5,
+        "n_diff": 59,
+        "diff_share": 0.921875
+      },
+      {
+        "removed": "pharmacie",
+        "added": "ecole",
+        "n_same": 9,
+        "n_diff": 55,
+        "diff_share": 0.859375
+      },
+      {
+        "removed": "club",
+        "added": "france",
+        "n_same": 35,
+        "n_diff": 28,
+        "diff_share": 0.4444444444444444
+      }
+    ]
+  }
+}

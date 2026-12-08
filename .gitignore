@@ -1,0 +1,11 @@
+dataset/
+work/
+output/
+_claude_transfer/
+*.parquet
+*.zip
+.DS_Store
+__pycache__/
+*.egg-info/
+.pytest_cache/
+catboost_info/

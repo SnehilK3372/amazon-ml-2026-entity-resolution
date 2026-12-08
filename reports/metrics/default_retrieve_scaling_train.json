@@ -1,0 +1,680 @@
+{
+  "1.0": {
+    "seconds": 2494.4,
+    "s1": 2206821,
+    "pairs": 134158371,
+    "n_workers": 3,
+    "partitions": [
+      {
+        "country": "US",
+        "state": null,
+        "s1": 1323633,
+        "records": 266978,
+        "file": "part-0000.parquet",
+        "pairs": 18326498,
+        "seconds": 1760.4,
+        "peak_mb": 3744
+      },
+      {
+        "country": "India",
+        "state": null,
+        "s1": 883188,
+        "records": 134323,
+        "file": "part-0001.parquet",
+        "pairs": 11465066,
+        "seconds": 519.6,
+        "peak_mb": 3557
+      },
+      {
+        "country": "India",
+        "state": "Maharashtra",
+        "s1": 191679,
+        "records": 870925,
+        "file": "part-0002.parquet",
+        "pairs": 9835110,
+        "seconds": 1050.3,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "TX",
+        "s1": 133202,
+        "records": 600392,
+        "file": "part-0003.parquet",
+        "pairs": 6554063,
+        "seconds": 590.3,
+        "peak_mb": 3557
+      },
+      {
+        "country": "India",
+        "state": "Delhi",
+        "s1": 121335,
+        "records": 551792,
+        "file": "part-0004.parquet",
+        "pairs": 6119544,
+        "seconds": 513.6,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "NY",
+        "s1": 102340,
+        "records": 461800,
+        "file": "part-0005.parquet",
+        "pairs": 5041731,
+        "seconds": 380.6,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "NC",
+        "s1": 94673,
+        "records": 426421,
+        "file": "part-0006.parquet",
+        "pairs": 4644669,
+        "seconds": 268.4,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "OH",
+        "s1": 85246,
+        "records": 384384,
+        "file": "part-0007.parquet",
+        "pairs": 4037677,
+        "seconds": 182.1,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "IL",
+        "s1": 75660,
+        "records": 340562,
+        "file": "part-0008.parquet",
+        "pairs": 3674236,
+        "seconds": 159.0,
+        "peak_mb": 3256
+      },
+      {
+        "country": "India",
+        "state": "Uttar Pradesh",
+        "s1": 73634,
+        "records": 333826,
+        "file": "part-0009.parquet",
+        "pairs": 3560955,
+        "seconds": 178.2,
+        "peak_mb": 3557
+      },
+      {
+        "country": "India",
+        "state": "Karnataka",
+        "s1": 69988,
+        "records": 318197,
+        "file": "part-0010.parquet",
+        "pairs": 3418119,
+        "seconds": 188.2,
+        "peak_mb": 3744
+      },
+      {
+        "country": "India",
+        "state": "Tamil Nadu",
+        "s1": 63290,
+        "records": 286781,
+        "file": "part-0011.parquet",
+        "pairs": 3059929,
+        "seconds": 115.4,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "TN",
+        "s1": 59647,
+        "records": 268701,
+        "file": "part-0012.parquet",
+        "pairs": 2838832,
+        "seconds": 101.4,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "VA",
+        "s1": 59579,
+        "records": 269140,
+        "file": "part-0013.parquet",
+        "pairs": 2775361,
+        "seconds": 95.4,
+        "peak_mb": 3744
+      },
+      {
+        "country": "India",
+        "state": "Gujarat",
+        "s1": 57445,
+        "records": 259991,
+        "file": "part-0014.parquet",
+        "pairs": 2762767,
+        "seconds": 111.3,
+        "peak_mb": 3256
+      },
+      {
+        "country": "India",
+        "state": "West Bengal",
+        "s1": 56871,
+        "records": 259535,
+        "file": "part-0015.parquet",
+        "pairs": 2708831,
+        "seconds": 111.1,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "MA",
+        "s1": 56804,
+        "records": 256108,
+        "file": "part-0016.parquet",
+        "pairs": 2769007,
+        "seconds": 91.0,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "AZ",
+        "s1": 56535,
+        "records": 255199,
+        "file": "part-0017.parquet",
+        "pairs": 2595159,
+        "seconds": 74.2,
+        "peak_mb": 3256
+      },
+      {
+        "country": "India",
+        "state": "Telangana",
+        "s1": 55928,
+        "records": 253341,
+        "file": "part-0018.parquet",
+        "pairs": 2667059,
+        "seconds": 141.8,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "IN",
+        "s1": 49413,
+        "records": 222864,
+        "file": "part-0019.parquet",
+        "pairs": 2275755,
+        "seconds": 69.3,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "WA",
+        "s1": 42179,
+        "records": 161441,
+        "file": "part-0020.parquet",
+        "pairs": 1920428,
+        "seconds": 42.5,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "MD",
+        "s1": 40657,
+        "records": 183122,
+        "file": "part-0021.parquet",
+        "pairs": 1840378,
+        "seconds": 50.0,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "CA",
+        "s1": 37396,
+        "records": 168677,
+        "file": "part-0022.parquet",
+        "pairs": 1661194,
+        "seconds": 36.9,
+        "peak_mb": 3256
+      },
+      {
+        "country": "India",
+        "state": "Haryana",
+        "s1": 35811,
+        "records": 161850,
+        "file": "part-0023.parquet",
+        "pairs": 1653607,
+        "seconds": 47.0,
+        "peak_mb": 3557
+      },
+      {
+        "country": "India",
+        "state": "Kerala",
+        "s1": 35372,
+        "records": 160894,
+        "file": "part-0024.parquet",
+        "pairs": 1595958,
+        "seconds": 48.0,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "AL",
+        "s1": 32583,
+        "records": 147033,
+        "file": "part-0025.parquet",
+        "pairs": 1507921,
+        "seconds": 31.1,
+        "peak_mb": 3256
+      },
+      {
+        "country": "India",
+        "state": "Rajasthan",
+        "s1": 32185,
+        "records": 146169,
+        "file": "part-0026.parquet",
+        "pairs": 1495088,
+        "seconds": 38.9,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "WI",
+        "s1": 31434,
+        "records": 141778,
+        "file": "part-0027.parquet",
+        "pairs": 1443182,
+        "seconds": 30.2,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "MN",
+        "s1": 31135,
+        "records": 139792,
+        "file": "part-0028.parquet",
+        "pairs": 1399076,
+        "seconds": 33.1,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "OR",
+        "s1": 29826,
+        "records": 134679,
+        "file": "part-0029.parquet",
+        "pairs": 1318920,
+        "seconds": 27.1,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "KY",
+        "s1": 29475,
+        "records": 132749,
+        "file": "part-0030.parquet",
+        "pairs": 1353680,
+        "seconds": 30.1,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "AR",
+        "s1": 27099,
+        "records": 122298,
+        "file": "part-0031.parquet",
+        "pairs": 1250100,
+        "seconds": 27.8,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "MO",
+        "s1": 25953,
+        "records": 116545,
+        "file": "part-0032.parquet",
+        "pairs": 1153383,
+        "seconds": 21.8,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "UT",
+        "s1": 23122,
+        "records": 103881,
+        "file": "part-0033.parquet",
+        "pairs": 1035827,
+        "seconds": 21.1,
+        "peak_mb": 3557
+      },
+      {
+        "country": "India",
+        "state": "Bihar",
+        "s1": 22847,
+        "records": 103451,
+        "file": "part-0034.parquet",
+        "pairs": 1039342,
+        "seconds": 25.6,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "OK",
+        "s1": 22719,
+        "records": 102204,
+        "file": "part-0035.parquet",
+        "pairs": 1036454,
+        "seconds": 19.2,
+        "peak_mb": 3256
+      },
+      {
+        "country": "India",
+        "state": "Madhya Pradesh",
+        "s1": 22503,
+        "records": 102161,
+        "file": "part-0036.parquet",
+        "pairs": 1017603,
+        "seconds": 24.0,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "IA",
+        "s1": 22479,
+        "records": 100920,
+        "file": "part-0037.parquet",
+        "pairs": 1028063,
+        "seconds": 21.5,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "CT",
+        "s1": 18427,
+        "records": 83078,
+        "file": "part-0038.parquet",
+        "pairs": 808635,
+        "seconds": 12.4,
+        "peak_mb": 3256
+      },
+      {
+        "country": "India",
+        "state": "Andhra Pradesh",
+        "s1": 17377,
+        "records": 68104,
+        "file": "part-0039.parquet",
+        "pairs": 777165,
+        "seconds": 21.0,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "WV",
+        "s1": 15907,
+        "records": 71695,
+        "file": "part-0040.parquet",
+        "pairs": 716313,
+        "seconds": 13.3,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "KS",
+        "s1": 15739,
+        "records": 70794,
+        "file": "part-0041.parquet",
+        "pairs": 701788,
+        "seconds": 13.4,
+        "peak_mb": 3744
+      },
+      {
+        "country": "India",
+        "state": "Orissa",
+        "s1": 13890,
+        "records": 63139,
+        "file": "part-0042.parquet",
+        "pairs": 595543,
+        "seconds": 13.0,
+        "peak_mb": 3557
+      },
+      {
+        "country": "India",
+        "state": "Punjab",
+        "s1": 13014,
+        "records": 58867,
+        "file": "part-0043.parquet",
+        "pairs": 564769,
+        "seconds": 12.6,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "ME",
+        "s1": 12123,
+        "records": 54326,
+        "file": "part-0044.parquet",
+        "pairs": 519486,
+        "seconds": 8.9,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "PA",
+        "s1": 11827,
+        "records": 52709,
+        "file": "part-0045.parquet",
+        "pairs": 511198,
+        "seconds": 9.5,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "NM",
+        "s1": 11635,
+        "records": 52661,
+        "file": "part-0046.parquet",
+        "pairs": 486672,
+        "seconds": 7.9,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "MT",
+        "s1": 10012,
+        "records": 45190,
+        "file": "part-0047.parquet",
+        "pairs": 423061,
+        "seconds": 8.5,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "DE",
+        "s1": 8726,
+        "records": 25605,
+        "file": "part-0048.parquet",
+        "pairs": 317541,
+        "seconds": 6.0,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "DC",
+        "s1": 6764,
+        "records": 30552,
+        "file": "part-0049.parquet",
+        "pairs": 283479,
+        "seconds": 7.2,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "ND",
+        "s1": 6704,
+        "records": 30291,
+        "file": "part-0050.parquet",
+        "pairs": 274968,
+        "seconds": 6.6,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "NE",
+        "s1": 5732,
+        "records": 25669,
+        "file": "part-0051.parquet",
+        "pairs": 221099,
+        "seconds": 5.3,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "VT",
+        "s1": 5253,
+        "records": 23539,
+        "file": "part-0052.parquet",
+        "pairs": 197501,
+        "seconds": 5.1,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "LA",
+        "s1": 4278,
+        "records": 19256,
+        "file": "part-0053.parquet",
+        "pairs": 143211,
+        "seconds": 3.9,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "CO",
+        "s1": 4254,
+        "records": 19199,
+        "file": "part-0054.parquet",
+        "pairs": 144553,
+        "seconds": 4.6,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "AK",
+        "s1": 3680,
+        "records": 16699,
+        "file": "part-0055.parquet",
+        "pairs": 124402,
+        "seconds": 5.3,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "SC",
+        "s1": 3310,
+        "records": 14951,
+        "file": "part-0056.parquet",
+        "pairs": 116134,
+        "seconds": 3.9,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "GA",
+        "s1": 3255,
+        "records": 14659,
+        "file": "part-0057.parquet",
+        "pairs": 122709,
+        "seconds": 4.9,
+        "peak_mb": 3256
+      },
+      {
+        "country": "US",
+        "state": "WY",
+        "s1": 2868,
+        "records": 11321,
+        "file": "part-0058.parquet",
+        "pairs": 99438,
+        "seconds": 3.9,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "SD",
+        "s1": 1381,
+        "records": 6340,
+        "file": "part-0059.parquet",
+        "pairs": 45519,
+        "seconds": 2.0,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "ID",
+        "s1": 1174,
+        "records": 5311,
+        "file": "part-0060.parquet",
+        "pairs": 40558,
+        "seconds": 3.4,
+        "peak_mb": 3557
+      },
+      {
+        "country": "US",
+        "state": "RI",
+        "s1": 753,
+        "records": 3377,
+        "file": "part-0061.parquet",
+        "pairs": 25676,
+        "seconds": 3.1,
+        "peak_mb": 3744
+      },
+      {
+        "country": "US",
+        "state": "FL",
+        "s1": 674,
+        "records": 1983,
+        "file": "part-0062.parquet",
+        "pairs": 16381,
+        "seconds": 2.4,
+        "peak_mb": 3256
+      },
+      {
+        "country": "India",
+        "state": "Odisha",
+        "s1": 8,
+        "records": 0,
+        "file": null,
+        "pairs": 0,
+        "seconds": 2.8,
+        "peak_mb": 3256
+      },
+      {
+        "country": "India",
+        "state": "Manipur",
+        "s1": 4,
+        "records": 0,
+        "file": null,
+        "pairs": 0,
+        "seconds": 2.8,
+        "peak_mb": 3557
+      },
+      {
+        "country": "India",
+        "state": "Chandigarh",
+        "s1": 3,
+        "records": 0,
+        "file": null,
+        "pairs": 0,
+        "seconds": 2.7,
+        "peak_mb": 3744
+      },
+      {
+        "country": "India",
+        "state": "Uttaranchal",
+        "s1": 1,
+        "records": 0,
+        "file": null,
+        "pairs": 0,
+        "seconds": 1.0,
+        "peak_mb": 3557
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "1.0": {
+    "seconds": 551.5,
+    "s1": 260171,
+    "pairs": 16369513,
+    "n_workers": 6,
+    "partitions": [
+      {
+        "country": "India",
+        "state": null,
+        "s1": 142930,
+        "records": 22078,
+        "file": "part-0000.parquet",
+        "pairs": 1917713,
+        "seconds": 29.0,
+        "peak_mb": 860
+      },
+      {
+        "country": "India",
+        "state": "Delhi",
+        "s1": 110628,
+        "records": 629136,
+        "file": "part-0001.parquet",
+        "pairs": 5828179,
+        "seconds": 548.5,
+        "peak_mb": 2006
+      },
+      {
+        "country": "France",
+        "state": null,
+        "s1": 72734,
+        "records": 12035,
+        "file": "part-0002.parquet",
+        "pairs": 773298,
+        "seconds": 11.1,
+        "peak_mb": 601
+      },
+      {
+        "country": "France",
+        "state": "Pays de la Loire",
+        "s1": 72734,
+        "records": 390174,
+        "file": "part-0003.parquet",
+        "pairs": 3784460,
+        "seconds": 236.7,
+        "peak_mb": 1508
+      },
+      {
+        "country": "US",
+        "state": null,
+        "s1": 44507,
+        "records": 9450,
+        "file": "part-0004.parquet",
+        "pairs": 570239,
+        "seconds": 9.0,
+        "peak_mb": 538
+      },
+      {
+        "country": "India",
+        "state": "Kerala",
+        "s1": 32302,
+        "records": 183902,
+        "file": "part-0005.parquet",
+        "pairs": 1525654,
+        "seconds": 90.2,
+        "peak_mb": 954
+      },
+      {
+        "country": "US",
+        "state": "UT",
+        "s1": 11506,
+        "records": 64179,
+        "file": "part-0006.parquet",
+        "pairs": 509975,
+        "seconds": 16.7,
+        "peak_mb": 824
+      },
+      {
+        "country": "US",
+        "state": "OK",
+        "s1": 11361,
+        "records": 63491,
+        "file": "part-0007.parquet",
+        "pairs": 516525,
+        "seconds": 16.4,
+        "peak_mb": 800
+      },
+      {
+        "country": "US",
+        "state": "WV",
+        "s1": 7989,
+        "records": 44677,
+        "file": "part-0008.parquet",
+        "pairs": 357607,
+        "seconds": 10.9,
+        "peak_mb": 969
+      },
+      {
+        "country": "US",
+        "state": "KS",
+        "s1": 7754,
+        "records": 43373,
+        "file": "part-0009.parquet",
+        "pairs": 343561,
+        "seconds": 10.0,
+        "peak_mb": 963
+      },
+      {
+        "country": "US",
+        "state": "NM",
+        "s1": 5897,
+        "records": 33067,
+        "file": "part-0010.parquet",
+        "pairs": 242302,
+        "seconds": 6.7,
+        "peak_mb": 950
+      }
+    ]
+  }
+}

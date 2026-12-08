@@ -1,0 +1,74 @@
+{
+  "F": {
+    "expected_f": 0.98652,
+    "thr_0.7": 0.98607,
+    "thr_0.75": 0.98598,
+    "rule_0.5_0.73": 0.98645,
+    "uncertain_per_s1": 0.139,
+    "uncertain_share": 0.0293,
+    "pred_per_s1": 3.381,
+    "expected_f_by_country": {
+      "India": 0.98568,
+      "US": 0.988
+    },
+    "gain_fold0": {
+      "p1": 0.8439,
+      "g_cmargin": 0.1209,
+      "g_cmax": 0.0034,
+      "g_c2": 0.0021,
+      "lgp_lo": 0.0012,
+      "g_csum": 0.0011,
+      "cos_a": 0.0011,
+      "g_e2": 0.001,
+      "g_ads_max": 0.0009,
+      "g_fn_eq": 0.0009,
+      "g_fn_ne": 0.0008,
+      "g_emax": 0.0008,
+      "g_ns_mean": 0.0007,
+      "cos_b": 0.0007,
+      "rec_name_cnt": 0.0007
+    }
+  },
+  "T": {
+    "expected_f": 0.98385,
+    "thr_0.7": 0.98364,
+    "thr_0.75": 0.98349,
+    "rule_0.5_0.73": 0.98381,
+    "uncertain_per_s1": 0.1828,
+    "uncertain_share": 0.0385,
+    "pred_per_s1": 3.374,
+    "expected_f_by_country": {
+      "India": 0.98254,
+      "US": 0.98613
+    },
+    "gain_fold0": {
+      "p1": 0.6073,
+      "g_cmargin": 0.2067,
+      "s2": 0.109,
+      "g_cn05": 0.0179,
+      "g_cmax": 0.0077,
+      "pct_s2": 0.0049,
+      "g_c2": 0.003,
+      "gap2": 0.0019,
+      "g_ads_max": 0.0018,
+      "g_csum": 0.0016,
+      "g_fn_eq": 0.0015,
+      "g_e2": 0.0013,
+      "n_s1_for_rec": 0.0012,
+      "g_fn_ne": 0.0012,
+      "g_crank": 0.001
+    }
+  },
+  "gain_over_stage3": {
+    "F": {
+      "expected_f": 0.00145,
+      "thr_0.7": 0.00101,
+      "rule_0.5_0.73": 0.00151
+    },
+    "T": {
+      "expected_f": 0.00225,
+      "thr_0.7": 0.00195,
+      "rule_0.5_0.73": 0.00243
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "country": "India",
+  "from_split": "train",
+  "number_patterns": {
+    "sib": {
+      "digit_dropped": 0.0398,
+      "exact_all": 0.0042,
+      "first_in": 0.0054,
+      "first_in+extra": 0.327,
+      "no_num": 0.0001,
+      "no_rec_num": 0.0006,
+      "no_s1_num": 0.0161,
+      "one_digit_changed": 0.004,
+      "one_digit_changed_last": 0.241,
+      "other": 0.1322,
+      "small_delta": 0.2212,
+      "zero_pad": 0.0083
+    },
+    "noise": {
+      "digit_dropped": 0.0315,
+      "exact_all": 0.704,
+      "first_in": 0.0024,
+      "first_in+extra": 0.1595,
+      "no_num": 0.0115,
+      "no_rec_num": 0.0013,
+      "no_s1_num": 0.003,
+      "one_digit_changed": 0.0046,
+      "one_digit_changed_last": 0.0243,
+      "other": 0.0143,
+      "small_delta": 0.0137,
+      "zero_pad": 0.03
+    }
+  },
+  "s1": 156707,
+  "records": 670289,
+  "true_pairs": 552818,
+  "records_per_s1": 4.28,
+  "records_with_state": 0.9609
+}

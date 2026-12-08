@@ -1,0 +1,105 @@
+{
+  "train_rows": 1667725,
+  "loco_F": {
+    "India->US": {
+      "expected_f": 0.95603,
+      "thr_0.7": 0.95642,
+      "thr_0.75": 0.95809,
+      "rule_0.5_0.73": 0.95531,
+      "uncertain_per_s1": 0.4284,
+      "uncertain_share": 0.0902,
+      "pred_per_s1": 3.427
+    },
+    "US->India": {
+      "expected_f": 0.93347,
+      "thr_0.7": 0.93324,
+      "thr_0.75": 0.93339,
+      "rule_0.5_0.73": 0.93226,
+      "uncertain_per_s1": 0.5325,
+      "uncertain_share": 0.1121,
+      "pred_per_s1": 3.363
+    }
+  },
+  "loco_T": {
+    "India->US": {
+      "expected_f": 0.97566,
+      "thr_0.7": 0.97562,
+      "thr_0.75": 0.97526,
+      "rule_0.5_0.73": 0.97547,
+      "uncertain_per_s1": 0.2852,
+      "uncertain_share": 0.06,
+      "pred_per_s1": 3.336
+    },
+    "US->India": {
+      "expected_f": 0.94785,
+      "thr_0.7": 0.94842,
+      "thr_0.75": 0.94975,
+      "rule_0.5_0.73": 0.94707,
+      "uncertain_per_s1": 0.4562,
+      "uncertain_share": 0.0961,
+      "pred_per_s1": 3.403
+    }
+  },
+  "F": {
+    "expected_f": 0.98511,
+    "thr_0.7": 0.98505,
+    "thr_0.75": 0.98482,
+    "rule_0.5_0.73": 0.985,
+    "uncertain_per_s1": 0.1772,
+    "uncertain_share": 0.0373,
+    "pred_per_s1": 3.368,
+    "expected_f_by_country": {
+      "India": 0.98411,
+      "US": 0.98688
+    },
+    "n_features": 85,
+    "gain_fold0": {
+      "s2": 0.471,
+      "gap1": 0.2018,
+      "lgp_lo": 0.0678,
+      "ext_lo_min": 0.0449,
+      "rrk": 0.0441,
+      "ext_lo_sum": 0.0393,
+      "hn_rel": 0.0112,
+      "rec_best": 0.0108,
+      "hn_mind": 0.0071,
+      "gap2": 0.006,
+      "n_s1_for_rec": 0.0058,
+      "dg_jacc": 0.0057,
+      "a_idf_cov_b": 0.0057,
+      "legal_cls_rel": 0.0054,
+      "dg_conf": 0.0053
+    }
+  },
+  "T": {
+    "expected_f": 0.98202,
+    "thr_0.7": 0.98211,
+    "thr_0.75": 0.98204,
+    "rule_0.5_0.73": 0.98189,
+    "uncertain_per_s1": 0.2259,
+    "uncertain_share": 0.0476,
+    "pred_per_s1": 3.364,
+    "expected_f_by_country": {
+      "India": 0.97991,
+      "US": 0.98573
+    },
+    "n_features": 104,
+    "gain_fold0": {
+      "s2": 0.6047,
+      "pct_s2": 0.1536,
+      "legal_cls_rel": 0.0228,
+      "gap1": 0.0171,
+      "hn_mind": 0.017,
+      "hn_rel": 0.0143,
+      "ext_sib_cnt": 0.0126,
+      "wc_add_content": 0.0115,
+      "dg_conf": 0.0081,
+      "dg_jacc": 0.008,
+      "a_idf_cov_b": 0.0064,
+      "n_s1_for_rec": 0.0061,
+      "wc_swap_sim": 0.0061,
+      "pct_gap2": 0.0051,
+      "rec_best": 0.0047
+    }
+  }
+}

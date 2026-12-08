@@ -1,0 +1,30 @@
+# Full data, 5-fold CV. Paths are relative to the directory you run from (MLC/).
+# Memory knobs assume about 10 GB free: per-step worker counts, a sample of S1 for the cheap pruner,
+# and a fraction of S1 to train stages 3-4 (out-of-fold p is still produced for every pair).
+data_dir: dataset
+shared_dir: work/shared      # ingest + learned maps: independent of the slice, shared by every config
+work_dir: work/full
+output_dir: output
+reports_dir: reports
+seed: 42
+n_workers: 4
+n_folds: 5
+slice: null
+normalize: {chunk_size: 150000}
+# M12 recall pack: record states from a per-country part map with log-count votes; channel D (address only);
+# a wider reverse channel in the no-state pass
+maps: {per_country: true, vote: logtot}
+retrieve: {k_a: 30, k_a_nostate: 5, k_b: 10, k_c: 3, k_c_nostate: 10, k_d: 20, k_d_nostate: 0,
+           df_cap_abs: 1000, df_cap_frac_a: 0.003, df_cap_frac_b: 0.002, n_workers: 3}
+prune: {m: 8, tau: 0.002, cap: 15, rounds: 150, num_leaves: 63, min_data_in_leaf: 200, max_bin: 63, chunk_size: 300000,
+        n_workers: 2, train_s1: 300000}
+# M16: legal forms compared up to spelling synonyms only; label-free lift of legal switches and added / removed words
+features: {chunk_size: 200000, n_workers: 3, legal_classes: fine, lift: true,
+           # unsupervised vocabularies are learned on these states' records (the country-wide street-key join runs out of memory)
+           vocab_states: [OK, UT, KS, NM, WV, Delhi, Kerala, Pays de la Loire]}
+# selftrain (M12): France's word tables from pseudo-labels (stage-4 p >= hi / <= lo), then head F for France
+# catboost (M16): CatBoost fold models on model F's features, averaged with LightGBM (logit mean) at stage 3
+models: {train_fraction: 1.0, loco: false, selftrain: {countries: [France], hi: 0.95, lo: 0.05, rounds: 2},
+         catboost: true, catboost_folds: 2, catboost_task: GPU}
+decision: {rule: expected_f, t1: 0.5, t2: 0.73}
+device: cpu

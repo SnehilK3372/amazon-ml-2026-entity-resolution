@@ -1,0 +1,22 @@
+{
+  "native_dict_size": 1318,
+  "per_country": true,
+  "vote": "logtot",
+  "state_map_parts": 30114,
+  "train_records_with_state": 0.9611150693604467,
+  "train_true_pairs_state_accuracy": 0.9996023790596037,
+  "train_s1_with_state": 0.9999981874379481,
+  "test_native_token_coverage": 0.9467392761924559,
+  "test_native_names_full": 0.804111871501133,
+  "region_changed_by_vote_France": 5,
+  "region_map_parts_France": 487,
+  "test_records_with_state": {
+    "US": 0.9635764027067111,
+    "India": 0.9733587136584234,
+    "France": 0.9699803413675189
+  },
+  "exclude_words": {
+    "default": 3553,
+    "France": 34
+  }
+}

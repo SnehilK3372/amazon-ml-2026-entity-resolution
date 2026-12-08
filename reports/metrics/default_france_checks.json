@@ -1,0 +1,44 @@
+{
+  "France": {
+    "s1": 259452,
+    "matches_per_s1": 3.226,
+    "empty_share": 0.061,
+    "uncertain_per_s1": 0.2422,
+    "uncertain_stage3_T": 0.3716,
+    "uncertain_stage3_F_before_M9": 0.2799,
+    "matches_with_sibling_word_or_moved_number": 0.0117,
+    "within_targets": {
+      "matches_per_s1": true,
+      "empty_share": true,
+      "uncertain_per_s1": true
+    }
+  },
+  "India": {
+    "s1": 809986,
+    "matches_per_s1": 3.369,
+    "empty_share": 0.0576,
+    "uncertain_per_s1": 0.1124,
+    "uncertain_stage3_T": 0.2242,
+    "uncertain_stage3_F_before_M9": 0.1654,
+    "matches_with_sibling_word_or_moved_number": 0.0169,
+    "within_targets": {
+      "matches_per_s1": true,
+      "empty_share": true,
+      "uncertain_per_s1": true
+    }
+  },
+  "US": {
+    "s1": 663106,
+    "matches_per_s1": 3.38,
+    "empty_share": 0.0576,
+    "uncertain_per_s1": 0.0956,
+    "uncertain_stage3_T": 0.1968,
+    "uncertain_stage3_F_before_M9": 0.1356,
+    "matches_with_sibling_word_or_moved_number": 0.0286,
+    "within_targets": {
+      "matches_per_s1": true,
+      "empty_share": true,
+      "uncertain_per_s1": true
+    }
+  }
+}

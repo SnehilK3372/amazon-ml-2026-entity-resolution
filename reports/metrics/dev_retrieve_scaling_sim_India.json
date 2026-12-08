@@ -1,0 +1,37 @@
+{
+  "1.0": {
+    "seconds": 208.3,
+    "s1": 156707,
+    "pairs": 8070835,
+    "n_workers": 6,
+    "partitions": [
+      {
+        "country": "India",
+        "state": null,
+        "s1": 156707,
+        "records": 26225,
+        "pairs": 1684096,
+        "seconds": 16.6,
+        "peak_mb": 635
+      },
+      {
+        "country": "India",
+        "state": "Delhi",
+        "s1": 121335,
+        "records": 498678,
+        "pairs": 4980678,
+        "seconds": 204.5,
+        "peak_mb": 1541
+      },
+      {
+        "country": "India",
+        "state": "Kerala",
+        "s1": 35372,
+        "records": 145332,
+        "pairs": 1406061,
+        "seconds": 29.5,
+        "peak_mb": 710
+      }
+    ]
+  }
+}

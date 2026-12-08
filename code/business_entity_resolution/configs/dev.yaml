@@ -1,0 +1,11 @@
+# Dev slice (PLAN.md M0): 7 states + one French region (test only), 2-fold CV. Everything not set here comes from default.yaml.
+base: default.yaml
+work_dir: work/dev
+output_dir: work/dev/output
+n_workers: 6
+n_folds: 2
+slice: {states: [OK, UT, KS, NM, WV, Delhi, Kerala, Pays de la Loire], seed: 0}   # the French region only exists on test
+retrieve: {n_workers: 6}
+prune: {n_workers: 3, train_s1: null, chunk_size: 300000}
+features: {n_workers: 6}
+models: {train_fraction: 1.0, loco: true}

@@ -1,0 +1,1078 @@
+{
+  "India": {
+    "words": [
+      {
+        "token": "industries",
+        "n_same": 191,
+        "n_diff": 639,
+        "diff_share": 0.7698795180722892
+      },
+      {
+        "token": "overseas",
+        "n_same": 173,
+        "n_diff": 657,
+        "diff_share": 0.791566265060241
+      },
+      {
+        "token": "enterprises",
+        "n_same": 188,
+        "n_diff": 636,
+        "diff_share": 0.7718446601941747
+      },
+      {
+        "token": "dr",
+        "n_same": 604,
+        "n_diff": 216,
+        "diff_share": 0.2634146341463415
+      },
+      {
+        "token": "ventures",
+        "n_same": 194,
+        "n_diff": 625,
+        "diff_share": 0.7631257631257631
+      },
+      {
+        "token": "shri",
+        "n_same": 578,
+        "n_diff": 226,
+        "diff_share": 0.2810945273631841
+      },
+      {
+        "token": "mr",
+        "n_same": 580,
+        "n_diff": 217,
+        "diff_share": 0.2722710163111669
+      },
+      {
+        "token": "holdings",
+        "n_same": 187,
+        "n_diff": 606,
+        "diff_share": 0.7641866330390921
+      },
+      {
+        "token": "infratech",
+        "n_same": 190,
+        "n_diff": 597,
+        "diff_share": 0.758576874205845
+      },
+      {
+        "token": "exports",
+        "n_same": 175,
+        "n_diff": 586,
+        "diff_share": 0.7700394218134035
+      },
+      {
+        "token": "sri",
+        "n_same": 552,
+        "n_diff": 194,
+        "diff_share": 0.26005361930294907
+      },
+      {
+        "token": "smt",
+        "n_same": 542,
+        "n_diff": 203,
+        "diff_share": 0.27248322147651005
+      },
+      {
+        "token": "group",
+        "n_same": 180,
+        "n_diff": 547,
+        "diff_share": 0.7524071526822559
+      },
+      {
+        "token": "center",
+        "n_same": 446,
+        "n_diff": 119,
+        "diff_share": 0.21061946902654868
+      },
+      {
+        "token": "services",
+        "n_same": 301,
+        "n_diff": 88,
+        "diff_share": 0.2262210796915167
+      },
+      {
+        "token": "service",
+        "n_same": 134,
+        "n_diff": 34,
+        "diff_share": 0.20238095238095238
+      },
+      {
+        "token": "partners",
+        "n_same": 132,
+        "n_diff": 32,
+        "diff_share": 0.1951219512195122
+      },
+      {
+        "token": "the",
+        "n_same": 75,
+        "n_diff": 18,
+        "diff_share": 0.1935483870967742
+      },
+      {
+        "token": "electronics",
+        "n_same": 21,
+        "n_diff": 44,
+        "diff_share": 0.676923076923077
+      },
+      {
+        "token": "furniture",
+        "n_same": 13,
+        "n_diff": 52,
+        "diff_share": 0.8
+      },
+      {
+        "token": "bakery",
+        "n_same": 9,
+        "n_diff": 53,
+        "diff_share": 0.8548387096774194
+      },
+      {
+        "token": "steel",
+        "n_same": 14,
+        "n_diff": 47,
+        "diff_share": 0.7704918032786885
+      },
+      {
+        "token": "foods",
+        "n_same": 23,
+        "n_diff": 36,
+        "diff_share": 0.6101694915254238
+      },
+      {
+        "token": "garments",
+        "n_same": 15,
+        "n_diff": 43,
+        "diff_share": 0.7413793103448276
+      },
+      {
+        "token": "textiles",
+        "n_same": 16,
+        "n_diff": 42,
+        "diff_share": 0.7241379310344828
+      },
+      {
+        "token": "jewellers",
+        "n_same": 12,
+        "n_diff": 43,
+        "diff_share": 0.7818181818181819
+      },
+      {
+        "token": "provision",
+        "n_same": 13,
+        "n_diff": 42,
+        "diff_share": 0.7636363636363637
+      },
+      {
+        "token": "motors",
+        "n_same": 9,
+        "n_diff": 45,
+        "diff_share": 0.8333333333333334
+      },
+      {
+        "token": "hardware",
+        "n_same": 13,
+        "n_diff": 38,
+        "diff_share": 0.7450980392156863
+      },
+      {
+        "token": "pharmacy",
+        "n_same": 12,
+        "n_diff": 39,
+        "diff_share": 0.7647058823529411
+      },
+      {
+        "token": "medicals",
+        "n_same": 14,
+        "n_diff": 35,
+        "diff_share": 0.7142857142857143
+      },
+      {
+        "token": "traders",
+        "n_same": 12,
+        "n_diff": 36,
+        "diff_share": 0.75
+      },
+      {
+        "token": "trading",
+        "n_same": 8,
+        "n_diff": 40,
+        "diff_share": 0.8333333333333334
+      },
+      {
+        "token": "automobiles",
+        "n_same": 13,
+        "n_diff": 34,
+        "diff_share": 0.723404255319149
+      },
+      {
+        "token": "technologies",
+        "n_same": 6,
+        "n_diff": 41,
+        "diff_share": 0.8723404255319149
+      },
+      {
+        "token": "hotel",
+        "n_same": 10,
+        "n_diff": 35,
+        "diff_share": 0.7777777777777778
+      },
+      {
+        "token": "restaurant",
+        "n_same": 12,
+        "n_diff": 32,
+        "diff_share": 0.7272727272727273
+      },
+      {
+        "token": "solutions",
+        "n_same": 11,
+        "n_diff": 33,
+        "diff_share": 0.75
+      },
+      {
+        "token": "sweets",
+        "n_same": 11,
+        "n_diff": 33,
+        "diff_share": 0.75
+      },
+      {
+        "token": "stores",
+        "n_same": 7,
+        "n_diff": 36,
+        "diff_share": 0.8372093023255814
+      },
+      {
+        "token": "agencies",
+        "n_same": 9,
+        "n_diff": 33,
+        "diff_share": 0.7857142857142857
+      },
+      {
+        "token": "constructions",
+        "n_same": 6,
+        "n_diff": 36,
+        "diff_share": 0.8571428571428571
+      },
+      {
+        "token": "engineering",
+        "n_same": 8,
+        "n_diff": 33,
+        "diff_share": 0.8048780487804879
+      },
+      {
+        "token": "general",
+        "n_same": 10,
+        "n_diff": 29,
+        "diff_share": 0.7435897435897436
+      },
+      {
+        "token": "लिमिटेड",
+        "n_same": 15,
+        "n_diff": 8,
+        "diff_share": 0.34782608695652173
+      }
+    ],
+    "substitutions": [
+      {
+        "removed": "delhi",
+        "added": "de1hi",
+        "n_same": 86,
+        "n_diff": 25,
+        "diff_share": 0.22522522522522523
+      },
+      {
+        "removed": "india",
+        "added": "center",
+        "n_same": 71,
+        "n_diff": 23,
+        "diff_share": 0.24468085106382978
+      },
+      {
+        "removed": "technologies",
+        "added": "services",
+        "n_same": 14,
+        "n_diff": 75,
+        "diff_share": 0.8426966292134831
+      },
+      {
+        "removed": "and",
+        "added": "center",
+        "n_same": 46,
+        "n_diff": 20,
+        "diff_share": 0.30303030303030304
+      },
+      {
+        "removed": "india",
+        "added": "services",
+        "n_same": 42,
+        "n_diff": 23,
+        "diff_share": 0.35384615384615387
+      },
+      {
+        "removed": "india",
+        "added": "lndia",
+        "n_same": 44,
+        "n_diff": 17,
+        "diff_share": 0.2786885245901639
+      },
+      {
+        "removed": "and",
+        "added": "services",
+        "n_same": 39,
+        "n_diff": 19,
+        "diff_share": 0.3275862068965517
+      },
+      {
+        "removed": "brothers",
+        "added": "center",
+        "n_same": 45,
+        "n_diff": 12,
+        "diff_share": 0.21052631578947367
+      },
+      {
+        "removed": "technologies",
+        "added": "india",
+        "n_same": 0,
+        "n_diff": 56,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "delhi",
+        "added": "center",
+        "n_same": 36,
+        "n_diff": 17,
+        "diff_share": 0.32075471698113206
+      },
+      {
+        "removed": "solutions",
+        "added": "center",
+        "n_same": 27,
+        "n_diff": 26,
+        "diff_share": 0.49056603773584906
+      },
+      {
+        "removed": "solutions",
+        "added": "services",
+        "n_same": 12,
+        "n_diff": 41,
+        "diff_share": 0.7735849056603774
+      },
+      {
+        "removed": "services",
+        "added": "center",
+        "n_same": 33,
+        "n_diff": 17,
+        "diff_share": 0.34
+      },
+      {
+        "removed": "technologies",
+        "added": "center",
+        "n_same": 22,
+        "n_diff": 27,
+        "diff_share": 0.5510204081632653
+      },
+      {
+        "removed": "ventures",
+        "added": "services",
+        "n_same": 9,
+        "n_diff": 39,
+        "diff_share": 0.8125
+      },
+      {
+        "removed": "engineering",
+        "added": "services",
+        "n_same": 8,
+        "n_diff": 38,
+        "diff_share": 0.8260869565217391
+      },
+      {
+        "removed": "trading",
+        "added": "center",
+        "n_same": 34,
+        "n_diff": 10,
+        "diff_share": 0.22727272727272727
+      },
+      {
+        "removed": "india",
+        "added": "service",
+        "n_same": 34,
+        "n_diff": 9,
+        "diff_share": 0.20930232558139536
+      },
+      {
+        "removed": "delhi",
+        "added": "services",
+        "n_same": 33,
+        "n_diff": 7,
+        "diff_share": 0.175
+      },
+      {
+        "removed": "hotels",
+        "added": "services",
+        "n_same": 2,
+        "n_diff": 38,
+        "diff_share": 0.95
+      },
+      {
+        "removed": "trading",
+        "added": "services",
+        "n_same": 21,
+        "n_diff": 16,
+        "diff_share": 0.43243243243243246
+      },
+      {
+        "removed": "beverages",
+        "added": "services",
+        "n_same": 1,
+        "n_diff": 34,
+        "diff_share": 0.9714285714285714
+      },
+      {
+        "removed": "steels",
+        "added": "services",
+        "n_same": 2,
+        "n_diff": 33,
+        "diff_share": 0.9428571428571428
+      },
+      {
+        "removed": "mass",
+        "added": "services",
+        "n_same": 1,
+        "n_diff": 33,
+        "diff_share": 0.9705882352941176
+      },
+      {
+        "removed": "plastics",
+        "added": "services",
+        "n_same": 1,
+        "n_diff": 33,
+        "diff_share": 0.9705882352941176
+      },
+      {
+        "removed": "prop",
+        "added": "services",
+        "n_same": 0,
+        "n_diff": 34,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "technologies",
+        "added": "solutions",
+        "n_same": 1,
+        "n_diff": 31,
+        "diff_share": 0.96875
+      },
+      {
+        "removed": "india",
+        "added": "partners",
+        "n_same": 24,
+        "n_diff": 7,
+        "diff_share": 0.22580645161290322
+      },
+      {
+        "removed": "ventures",
+        "added": "center",
+        "n_same": 17,
+        "n_diff": 14,
+        "diff_share": 0.45161290322580644
+      },
+      {
+        "removed": "plastics",
+        "added": "india",
+        "n_same": 3,
+        "n_diff": 26,
+        "diff_share": 0.896551724137931
+      },
+      {
+        "removed": "ventures",
+        "added": "india",
+        "n_same": 0,
+        "n_diff": 29,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "beverages",
+        "added": "india",
+        "n_same": 0,
+        "n_diff": 28,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "engineering",
+        "added": "india",
+        "n_same": 0,
+        "n_diff": 28,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "hotels",
+        "added": "india",
+        "n_same": 0,
+        "n_diff": 28,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "industries",
+        "added": "center",
+        "n_same": 18,
+        "n_diff": 10,
+        "diff_share": 0.35714285714285715
+      },
+      {
+        "removed": "mass",
+        "added": "india",
+        "n_same": 3,
+        "n_diff": 25,
+        "diff_share": 0.8928571428571429
+      },
+      {
+        "removed": "prop",
+        "added": "india",
+        "n_same": 0,
+        "n_diff": 28,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "steels",
+        "added": "india",
+        "n_same": 0,
+        "n_diff": 28,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "and",
+        "added": "com",
+        "n_same": 20,
+        "n_diff": 7,
+        "diff_share": 0.25925925925925924
+      },
+      {
+        "removed": "consultants",
+        "added": "center",
+        "n_same": 20,
+        "n_diff": 7,
+        "diff_share": 0.25925925925925924
+      }
+    ]
+  },
+  "US": {
+    "words": [
+      {
+        "token": "partners",
+        "n_same": 52,
+        "n_diff": 1310,
+        "diff_share": 0.9618208516886931
+      },
+      {
+        "token": "holdings",
+        "n_same": 8,
+        "n_diff": 1302,
+        "diff_share": 0.9938931297709923
+      },
+      {
+        "token": "group",
+        "n_same": 14,
+        "n_diff": 1236,
+        "diff_share": 0.9888
+      },
+      {
+        "token": "the",
+        "n_same": 604,
+        "n_diff": 161,
+        "diff_share": 0.21045751633986928
+      },
+      {
+        "token": "westgate",
+        "n_same": 3,
+        "n_diff": 262,
+        "diff_share": 0.9886792452830189
+      },
+      {
+        "token": "north",
+        "n_same": 3,
+        "n_diff": 240,
+        "diff_share": 0.9876543209876543
+      },
+      {
+        "token": "riverside",
+        "n_same": 2,
+        "n_diff": 237,
+        "diff_share": 0.9916317991631799
+      },
+      {
+        "token": "valley",
+        "n_same": 0,
+        "n_diff": 236,
+        "diff_share": 1.0
+      },
+      {
+        "token": "downtown",
+        "n_same": 0,
+        "n_diff": 233,
+        "diff_share": 1.0
+      },
+      {
+        "token": "uptown",
+        "n_same": 0,
+        "n_diff": 232,
+        "diff_share": 1.0
+      },
+      {
+        "token": "center",
+        "n_same": 172,
+        "n_diff": 59,
+        "diff_share": 0.2554112554112554
+      },
+      {
+        "token": "highland",
+        "n_same": 2,
+        "n_diff": 227,
+        "diff_share": 0.9912663755458515
+      },
+      {
+        "token": "southside",
+        "n_same": 1,
+        "n_diff": 228,
+        "diff_share": 0.9956331877729258
+      },
+      {
+        "token": "eastgate",
+        "n_same": 1,
+        "n_diff": 226,
+        "diff_share": 0.9955947136563876
+      },
+      {
+        "token": "south",
+        "n_same": 0,
+        "n_diff": 227,
+        "diff_share": 1.0
+      },
+      {
+        "token": "lakeside",
+        "n_same": 1,
+        "n_diff": 223,
+        "diff_share": 0.9955357142857143
+      },
+      {
+        "token": "central",
+        "n_same": 3,
+        "n_diff": 217,
+        "diff_share": 0.9863636363636363
+      },
+      {
+        "token": "summit",
+        "n_same": 1,
+        "n_diff": 218,
+        "diff_share": 0.9954337899543378
+      },
+      {
+        "token": "metro",
+        "n_same": 0,
+        "n_diff": 218,
+        "diff_share": 1.0
+      },
+      {
+        "token": "east",
+        "n_same": 0,
+        "n_diff": 216,
+        "diff_share": 1.0
+      },
+      {
+        "token": "harbor",
+        "n_same": 2,
+        "n_diff": 213,
+        "diff_share": 0.9906976744186047
+      },
+      {
+        "token": "midtown",
+        "n_same": 1,
+        "n_diff": 214,
+        "diff_share": 0.9953488372093023
+      },
+      {
+        "token": "northside",
+        "n_same": 1,
+        "n_diff": 214,
+        "diff_share": 0.9953488372093023
+      },
+      {
+        "token": "greater",
+        "n_same": 1,
+        "n_diff": 209,
+        "diff_share": 0.9952380952380953
+      },
+      {
+        "token": "west",
+        "n_same": 1,
+        "n_diff": 209,
+        "diff_share": 0.9952380952380953
+      },
+      {
+        "token": "coastal",
+        "n_same": 2,
+        "n_diff": 204,
+        "diff_share": 0.9902912621359223
+      },
+      {
+        "token": "services",
+        "n_same": 117,
+        "n_diff": 40,
+        "diff_share": 0.25477707006369427
+      },
+      {
+        "token": "com",
+        "n_same": 76,
+        "n_diff": 12,
+        "diff_share": 0.13636363636363635
+      },
+      {
+        "token": "service",
+        "n_same": 65,
+        "n_diff": 21,
+        "diff_share": 0.2441860465116279
+      },
+      {
+        "token": "lnc",
+        "n_same": 45,
+        "n_diff": 1,
+        "diff_share": 0.021739130434782608
+      },
+      {
+        "token": "foundation",
+        "n_same": 21,
+        "n_diff": 6,
+        "diff_share": 0.2222222222222222
+      },
+      {
+        "token": "federation",
+        "n_same": 19,
+        "n_diff": 7,
+        "diff_share": 0.2692307692307692
+      },
+      {
+        "token": "trust",
+        "n_same": 18,
+        "n_diff": 8,
+        "diff_share": 0.3076923076923077
+      },
+      {
+        "token": "association",
+        "n_same": 24,
+        "n_diff": 1,
+        "diff_share": 0.04
+      },
+      {
+        "token": "commission",
+        "n_same": 22,
+        "n_diff": 3,
+        "diff_share": 0.12
+      },
+      {
+        "token": "society",
+        "n_same": 17,
+        "n_diff": 8,
+        "diff_share": 0.32
+      },
+      {
+        "token": "board",
+        "n_same": 16,
+        "n_diff": 8,
+        "diff_share": 0.3333333333333333
+      },
+      {
+        "token": "council",
+        "n_same": 12,
+        "n_diff": 11,
+        "diff_share": 0.4782608695652174
+      },
+      {
+        "token": "district",
+        "n_same": 18,
+        "n_diff": 4,
+        "diff_share": 0.18181818181818182
+      }
+    ],
+    "substitutions": [
+      {
+        "removed": "and",
+        "added": "center",
+        "n_same": 57,
+        "n_diff": 14,
+        "diff_share": 0.19718309859154928
+      },
+      {
+        "removed": "and",
+        "added": "services",
+        "n_same": 50,
+        "n_diff": 4,
+        "diff_share": 0.07407407407407407
+      },
+      {
+        "removed": "partners",
+        "added": "center",
+        "n_same": 19,
+        "n_diff": 12,
+        "diff_share": 0.3870967741935484
+      },
+      {
+        "removed": "center",
+        "added": "centre",
+        "n_same": 19,
+        "n_diff": 8,
+        "diff_share": 0.2962962962962963
+      },
+      {
+        "removed": "associates",
+        "added": "center",
+        "n_same": 23,
+        "n_diff": 2,
+        "diff_share": 0.08
+      },
+      {
+        "removed": "care",
+        "added": "center",
+        "n_same": 11,
+        "n_diff": 13,
+        "diff_share": 0.5416666666666666
+      },
+      {
+        "removed": "and",
+        "added": "service",
+        "n_same": 17,
+        "n_diff": 3,
+        "diff_share": 0.15
+      },
+      {
+        "removed": "and",
+        "added": "partners",
+        "n_same": 13,
+        "n_diff": 6,
+        "diff_share": 0.3157894736842105
+      },
+      {
+        "removed": "medicine",
+        "added": "center",
+        "n_same": 10,
+        "n_diff": 9,
+        "diff_share": 0.47368421052631576
+      },
+      {
+        "removed": "center",
+        "added": "services",
+        "n_same": 16,
+        "n_diff": 2,
+        "diff_share": 0.1111111111111111
+      },
+      {
+        "removed": "associates",
+        "added": "services",
+        "n_same": 11,
+        "n_diff": 5,
+        "diff_share": 0.3125
+      },
+      {
+        "removed": "associates",
+        "added": "ass0ciates",
+        "n_same": 10,
+        "n_diff": 5,
+        "diff_share": 0.3333333333333333
+      },
+      {
+        "removed": "care",
+        "added": "ce",
+        "n_same": 12,
+        "n_diff": 3,
+        "diff_share": 0.2
+      },
+      {
+        "removed": "surgical",
+        "added": "pediatric",
+        "n_same": 0,
+        "n_diff": 14,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "do",
+        "added": "services",
+        "n_same": 13,
+        "n_diff": 0,
+        "diff_share": 0.0
+      },
+      {
+        "removed": "partners",
+        "added": "services",
+        "n_same": 8,
+        "n_diff": 5,
+        "diff_share": 0.38461538461538464
+      },
+      {
+        "removed": "care",
+        "added": "services",
+        "n_same": 11,
+        "n_diff": 1,
+        "diff_share": 0.08333333333333333
+      },
+      {
+        "removed": "institute",
+        "added": "services",
+        "n_same": 6,
+        "n_diff": 6,
+        "diff_share": 0.5
+      },
+      {
+        "removed": "associates",
+        "added": "associate",
+        "n_same": 11,
+        "n_diff": 0,
+        "diff_share": 0.0
+      },
+      {
+        "removed": "center",
+        "added": "partners",
+        "n_same": 6,
+        "n_diff": 5,
+        "diff_share": 0.45454545454545453
+      },
+      {
+        "removed": "clinic",
+        "added": "services",
+        "n_same": 7,
+        "n_diff": 4,
+        "diff_share": 0.36363636363636365
+      },
+      {
+        "removed": "health",
+        "added": "services",
+        "n_same": 8,
+        "n_diff": 3,
+        "diff_share": 0.2727272727272727
+      },
+      {
+        "removed": "cardiology",
+        "added": "center",
+        "n_same": 7,
+        "n_diff": 3,
+        "diff_share": 0.3
+      },
+      {
+        "removed": "global",
+        "added": "center",
+        "n_same": 8,
+        "n_diff": 2,
+        "diff_share": 0.2
+      },
+      {
+        "removed": "health",
+        "added": "center",
+        "n_same": 6,
+        "n_diff": 4,
+        "diff_share": 0.4
+      },
+      {
+        "removed": "specialists",
+        "added": "center",
+        "n_same": 7,
+        "n_diff": 3,
+        "diff_share": 0.3
+      },
+      {
+        "removed": "alliance",
+        "added": "center",
+        "n_same": 7,
+        "n_diff": 2,
+        "diff_share": 0.2222222222222222
+      },
+      {
+        "removed": "association",
+        "added": "center",
+        "n_same": 2,
+        "n_diff": 7,
+        "diff_share": 0.7777777777777778
+      },
+      {
+        "removed": "cardiology",
+        "added": "eye",
+        "n_same": 0,
+        "n_diff": 9,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "dds",
+        "added": "services",
+        "n_same": 6,
+        "n_diff": 3,
+        "diff_share": 0.3333333333333333
+      },
+      {
+        "removed": "family",
+        "added": "fami1y",
+        "n_same": 6,
+        "n_diff": 3,
+        "diff_share": 0.3333333333333333
+      },
+      {
+        "removed": "green",
+        "added": "6reen",
+        "n_same": 5,
+        "n_diff": 4,
+        "diff_share": 0.4444444444444444
+      },
+      {
+        "removed": "network",
+        "added": "center",
+        "n_same": 9,
+        "n_diff": 0,
+        "diff_share": 0.0
+      },
+      {
+        "removed": "associates",
+        "added": "care",
+        "n_same": 0,
+        "n_diff": 8,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "capital",
+        "added": "center",
+        "n_same": 5,
+        "n_diff": 3,
+        "diff_share": 0.375
+      },
+      {
+        "removed": "care",
+        "added": "service",
+        "n_same": 4,
+        "n_diff": 4,
+        "diff_share": 0.5
+      },
+      {
+        "removed": "city",
+        "added": "center",
+        "n_same": 6,
+        "n_diff": 2,
+        "diff_share": 0.25
+      },
+      {
+        "removed": "deli",
+        "added": "nails",
+        "n_same": 0,
+        "n_diff": 8,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "group",
+        "added": "care",
+        "n_same": 0,
+        "n_diff": 8,
+        "diff_share": 1.0
+      },
+      {
+        "removed": "international",
+        "added": "center",
+        "n_same": 4,
+        "n_diff": 4,
+        "diff_share": 0.5
+      }
+    ]
+  }
+}

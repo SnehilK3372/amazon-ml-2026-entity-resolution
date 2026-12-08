@@ -1,0 +1,41 @@
+{
+  "lightgbm": {
+    "expected_f": 0.9858,
+    "thr_0.7": 0.98587,
+    "thr_0.75": 0.98583,
+    "rule_0.5_0.73": 0.98573,
+    "uncertain_per_s1": 0.1202,
+    "uncertain_share": 0.026,
+    "pred_per_s1": 3.347,
+    "expected_f_by_country": {
+      "India": 0.98501,
+      "US": 0.98634
+    }
+  },
+  "catboost": {
+    "expected_f": 0.98553,
+    "thr_0.7": 0.98556,
+    "thr_0.75": 0.98553,
+    "rule_0.5_0.73": 0.98545,
+    "uncertain_per_s1": 0.1323,
+    "uncertain_share": 0.0287,
+    "pred_per_s1": 3.346,
+    "expected_f_by_country": {
+      "India": 0.98463,
+      "US": 0.98613
+    }
+  },
+  "average": {
+    "expected_f": 0.98588,
+    "thr_0.7": 0.98591,
+    "thr_0.75": 0.98588,
+    "rule_0.5_0.73": 0.98581,
+    "uncertain_per_s1": 0.1238,
+    "uncertain_share": 0.0268,
+    "pred_per_s1": 3.347,
+    "expected_f_by_country": {
+      "India": 0.98507,
+      "US": 0.98641
+    }
+  }
+}
